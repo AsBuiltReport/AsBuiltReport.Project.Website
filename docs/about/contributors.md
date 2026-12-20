@@ -73,11 +73,8 @@ Thanks to all the other code contributors who have also helped improve AsBuiltRe
 | AsBuiltReport.Nutanix.PrismElement | <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
 | AsBuiltReport.PureStorage.FlashArray | <a href="https://github.com/jhall12" target="_blank">@jhall12</a>, <a href="https://github.com/mattallford" target="_blank">@mattallford</a>, <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
 | AsBuiltReport.Rubrik.CDM | <a href="https://github.com/mwpreston" target="_blank">@mwpreston</a>, <a href="https://github.com/rfitzhugh" target="_blank">@rfitzhugh</a>, <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
-| AsBuiltReport.VMware.AppVolumes | <a href="https://github.com/benwa" target="_blank">@benwa</a>, <a href="https://github.com/childebrandt42" target="_blank">@childebrandt42</a>, <a href="https://github.com/mattallford" target="_blank">@mattallford</a>, <a href="https://github.com/rebelinux" target="_blank">@rebelinux</a>, <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
 | AsBuiltReport.VMware.ESXi | <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
-| AsBuiltReport.VMware.Horizon | <a href="https://github.com/childebrandt42" target="_blank">@childebrandt42</a>, <a href="https://github.com/rebelinux" target="_blank">@rebelinux</a>, <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
 | AsBuiltReport.VMware.HorizonCloud | <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
-| AsBuiltReport.VMware.SRM | <a href="https://github.com/flynngw" target="_blank">@flynngw</a>, <a href="https://github.com/rebelinux" target="_blank">@rebelinux</a>, <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
 | AsBuiltReport.VMware.UAG | <a href="https://github.com/childebrandt42" target="_blank">@childebrandt42</a>, <a href="https://github.com/rebelinux" target="_blank">@rebelinux</a>, <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
 | AsBuiltReport.VMware.WorkspaceOneAccess | <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
 | AsBuiltReport.VMware.WorkspaceOneUEM | <a href="https://github.com/tpcarman" target="_blank">@tpcarman</a> |
