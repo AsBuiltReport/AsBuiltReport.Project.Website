@@ -162,6 +162,7 @@ Each module documents one product and is maintained by people who run it. See th
     [Microsoft.AD](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.AD#readme){ .abr-chip }
     [Microsoft.Azure](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.Azure#readme){ .abr-chip }
     [Microsoft.DHCP](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.DHCP#readme){ .abr-chip }
+    [Microsoft.HyperV](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.HyperV#readme){ .abr-chip }
     [Microsoft.SCVMM](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM#readme){ .abr-chip }
     [Microsoft.Windows](https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.Windows#readme){ .abr-chip }
 
@@ -181,7 +182,6 @@ Each module documents one product and is maintained by people who run it. See th
 -   **VMware**
 
     [VMware.ESXi](https://github.com/AsBuiltReport/AsBuiltReport.VMware.ESXi#readme){ .abr-chip }
-    [VMware.SRM](https://github.com/AsBuiltReport/AsBuiltReport.VMware.SRM#readme){ .abr-chip }
     [VMware.vSphere](https://github.com/AsBuiltReport/AsBuiltReport.VMware.vSphere#readme){ .abr-chip }
 
 </div>

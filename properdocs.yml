@@ -162,6 +162,7 @@ nav:
         - Microsoft Active Directory: https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.AD#readme
         - Microsoft Azure: https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.Azure#readme
         - Microsoft DHCP: https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.DHCP#readme
+        - Microsoft Hyper-V: https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.HyperV#readme
         - Microsoft SCVMM: https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM#readme
         - Microsoft Windows: https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.Windows#readme
       - NetApp:
@@ -173,7 +174,6 @@ nav:
         - Veeam VBR: https://github.com/AsBuiltReport/AsBuiltReport.Veeam.VBR#readme
       - VMware:
         - VMware ESXi: https://github.com/AsBuiltReport/AsBuiltReport.VMware.ESXi#readme
-        - VMware Site Recovery Manager: https://github.com/AsBuiltReport/AsBuiltReport.VMware.SRM#readme
         - VMware vSphere: https://github.com/AsBuiltReport/AsBuiltReport.VMware.vSphere#readme
   - Developer Guide:
     - dev-guide/contributing.md
